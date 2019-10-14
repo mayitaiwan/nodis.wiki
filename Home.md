@@ -15,3 +15,4 @@ printsql就是打印sql，目前就这么多
 这里有if where  choose when foreach otherwise set标签，与mybatis中使用方法几乎一模一样  
 这里也有${}直接写sql语句，跟mybatis中一样  
 这里没有trim标签  
+需要说明的是这里的xml2js是我改动过的，与官方的xml2js是不同的
